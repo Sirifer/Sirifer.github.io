@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>英语水平测试站</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="hero-panel">
+        <p class="eyebrow">CET-4 / CET-6 Self Check</p>
+        <h1>四六级选手英语水平自测</h1>
+        <p class="hero-copy">
+          更贴近四六级备考场景的 15 题自测，从词汇、语法、阅读和语感四个维度快速判断你现在更接近四级哪一档，还是已经能冲六级。
+        </p>
+        <ul class="hero-points">
+          <li>15 道题，难度从四级基础到六级进阶</li>
+          <li>结果更偏向四六级备考定位，不是官方成绩预测</li>
+          <li>测完直接看到你的备考档位和提升重点</li>
+        </ul>
+        <div class="hero-badge-cluster">
+          <span>适合刷题前摸底</span>
+          <span>适合小红书截图分享</span>
+          <span>适合做主页引流工具</span>
+        </div>
+      </aside>
+
+      <main class="quiz-panel">
+        <section id="intro-card" class="card active">
+          <div class="card-top">
+            <span class="tag">免费测试</span>
+            <span class="tag light">适合学生自测</span>
+          </div>
+          <h2>开始前看一下</h2>
+          <p>
+            这不是官方四六级模考，但很适合在刷题前先摸底，看自己当前更适合补基础、冲四级，还是往六级提分。
+          </p>
+          <div class="intro-grid">
+            <article>
+              <h3>适合谁</h3>
+              <p>准备四级、六级，或者想知道自己处在什么备考档位的同学。</p>
+            </article>
+            <article>
+              <h3>怎么答</h3>
+              <p>尽量凭第一感觉作答，不要查词典，这样结果更真实。</p>
+            </article>
+            <article>
+              <h3>看什么</h3>
+              <p>总分、四六级档位判断、能力画像和下一步复习建议。</p>
+            </article>
+          </div>
+          <button id="start-btn" class="primary-btn">开始测试</button>
+        </section>
+
+        <section id="quiz-card" class="card">
+          <div class="quiz-header">
+            <div>
+              <p class="eyebrow">Progress</p>
+              <h2 id="section-title">英语水平测试</h2>
+            </div>
+            <div class="progress-meta">
+              <span id="progress-text">第 1 / 15 题</span>
+              <span id="question-points">2 分</span>
+            </div>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+
+          <article class="question-card">
+            <p id="question-type" class="question-type"></p>
+            <h3 id="question-text" class="question-text"></h3>
+            <div id="options-list" class="options-list"></div>
+          </article>
+
+          <div class="quiz-actions">
+            <button id="prev-btn" class="ghost-btn" type="button">上一题</button>
+            <button id="next-btn" class="primary-btn" type="button">下一题</button>
+          </div>
+        </section>
+
+        <section id="result-card" class="card">
+          <div class="card-top">
+            <span class="tag success">测试完成</span>
+            <span class="tag light">建议截图这一页发小红书</span>
+          </div>
+          <h2>你的四六级备考定位</h2>
+          <div class="result-grid">
+            <div class="result-main share-shot">
+              <p class="score-label">综合得分</p>
+              <p id="score-text" class="score-text">0 / 30</p>
+              <p id="level-badge" class="level-badge">A1 入门</p>
+              <p id="level-description" class="level-description"></p>
+              <div class="share-note-hint">
+                <span>适合截图区域</span>
+                <span>发笔记时可直接展示你的结果卡片</span>
+              </div>
+            </div>
+            <div class="result-side">
+              <div class="mini-card">
+                <p class="mini-title">优势维度</p>
+                <p id="strength-text" class="mini-body"></p>
+              </div>
+              <div class="mini-card">
+                <p class="mini-title">优先提升</p>
+                <p id="weakness-text" class="mini-body"></p>
+              </div>
+            </div>
+          </div>
+
+          <section class="analysis-block">
+            <h3>能力画像</h3>
+            <div id="category-breakdown" class="breakdown-list"></div>
+          </section>
+
+          <section class="analysis-block">
+            <h3>下一步建议</h3>
+            <ul id="advice-list" class="advice-list"></ul>
+          </section>
+
+          <section class="analysis-block share-copy-block">
+            <div class="share-copy-head">
+              <h3>小红书配文建议</h3>
+              <button id="copy-share-btn" class="ghost-btn" type="button">复制文案</button>
+            </div>
+            <div id="share-copy" class="share-copy-box"></div>
+          </section>
+
+          <div class="quiz-actions">
+            <button id="restart-btn" class="primary-btn" type="button">重新测试</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
