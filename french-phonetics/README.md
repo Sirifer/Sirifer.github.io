@@ -23,4 +23,13 @@ GitHub Pages：上传本目录到仓库，选择 Settings → Pages → Deploy f
 
 /ɑ/ 和 /a/、/œ̃/ 和 /ɛ̃/ 在部分现代口音中合并。广式音标保留教学区分；合成例词语音可能体现合并，不应作为这两组对立音的唯一训练材料。/ŋ/ 为外来词补充音，未计入传统 36 音。
 
-独立 IPA 录音来源和开放许可见 credits.html 与 audio/ipa/credits.json；/ɛ̃/ 使用单音感叹词 hein 的合成发音。部分辅音示范带辅助元音。例词音频由 Microsoft Edge 法语声音 fr-FR-DeniseNeural 合成，非真人教学录音。重新生成需 Python 的 `edge-tts` 包和 Node.js：`python3 scripts/generate-audio.py`。生成脚本仅用于维护，访问网页时不会执行。
+独立 IPA 录音来源和开放许可见 credits.html 与 audio/ipa/credits.json；/ɛ̃/ 使用真人鼻元音录音。法语 /ə/ 采用圆唇实现 [ø̞~œ̝] 的教学示范，/t、d/ 使用齿音示范 [t̪、d̪]。部分辅音示范带辅助元音。例词音频由 Microsoft Edge 法语声音 fr-FR-DeniseNeural 合成，非真人教学录音。重新生成需 Python 的 `edge-tts` 包和 Node.js：`python3 scripts/generate-audio.py`。生成脚本仅用于维护，访问网页时不会执行。
+
+
+## 发音资料复核（2026-11-27）
+
+复核了 36 个音标的数据映射与来源标签，替换四项示范：/ə/ 的通用中央元音改为圆唇实现示范，/ɛ̃/ 的合成感叹词改为真人鼻元音，/t、d/ 的齿龈示范改为齿音。/ɑ~a/、/œ̃~ɛ̃/ 的口音合并和 /ʁ/ 摩擦强弱差异在相关卡片上标明。
+
+这次复核依据来源对录音的描述及语音学资料，未进行逐音听审。不能将“文件可解码”和“来源标签匹配”表述为已确认所有读音标准。合成例词也可能体现口音合并。没有使用、上传或链接用户的录屏。
+
+资料：[Fougeron 等的法语 schwa 研究](https://www.icphs2007.de/conference/Papers/1698/1698.pdf)、[南安普顿大学语音学入门](https://www.humbox.ac.uk/62/1/PhoneticsFull.pdf)。

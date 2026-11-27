@@ -22,5 +22,4 @@ async def main():
                     if attempt==2:raise
                     await asyncio.sleep(2)
     await asyncio.gather(*(generate(w) for p in items for w in p['words']))
-    await generate({'word':'hein','audio':'audio/ipa/14.mp3'})
 asyncio.run(main())
